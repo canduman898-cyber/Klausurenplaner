@@ -1,0 +1,13 @@
+{
+  "name": "Klausuren",
+  "short_name": "Klausuren",
+  "description": "Klausurplaner mit Datum, Uhrzeit und Ort",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#5b6cff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
